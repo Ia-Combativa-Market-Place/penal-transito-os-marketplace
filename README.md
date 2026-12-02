@@ -4,7 +4,7 @@ Apoio ao advogado criminalista na defesa ou assistência de acusação da vítim
 
 ## Instalação no Cowork
 
-No Claude Desktop, abra a área de plugins do Cowork, escolha adicionar um marketplace e informe `https://github.com/sbroggioadv/penal-transito-os-marketplace`. Instale **penal-transito-os**, abra uma conversa e execute `/penal-transito-install` para configurar a pasta privada e o índice de matérias. Use `/penal-transito-master` para conduzir o caso.
+No Claude Desktop, abra a área de plugins do Cowork, escolha adicionar um marketplace e informe `https://github.com/Ia-Combativa-Market-Place/penal-transito-os-marketplace`. Instale **penal-transito-os**, abra uma conversa e execute `/penal-transito-install` para configurar a pasta privada e o índice de matérias. Use `/penal-transito-master` para conduzir o caso.
 
 ## Escopo e limites
 
